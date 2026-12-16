@@ -2,7 +2,7 @@
 
 ![Infinity 87.5 Rev 2](https://i.imgur.com/9dDdLaz.jpeg)
 
-The Infinity 87.5 is in the popular A87 form factor with top-sided USB Type-C and supports BOTH the F12 and F13 footprints, so it is compatible with a number of TKL boards like Geonworks Frog/F1-8x, KFE-CE, and Singa Jaguar, among others. Revision 2 is powered by 
+The Infinity 87.5 is in the popular A87 form factor with top-sided USB Type-C and supports BOTH the F12 and F13 footprints, so it is compatible with a number of TKL boards like Geonworks Frog/F1-8x, KFE-CE, and Singa Jaguar, among others. Revision 2 is powered by
 
 * Keyboard Maintainer: [Mechlovin' Studio](https://github.com/mechlovin)
 * Hardware Supported: Most H87C compatible keyboards
